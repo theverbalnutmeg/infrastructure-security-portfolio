@@ -24,7 +24,7 @@ graph TD
     end
 
     subgraph Compute & Storage
-        LAN --> Atlas[Atlas Server<br/>Ubuntu 26.04.1 LTS / Docker / 14TB ZFS]
+        LAN --> Atlas[Atlas Server<br/>Debian / Docker / 14TB ZFS]
     end
 
     subgraph Remote Access & BC/DR
@@ -43,11 +43,11 @@ graph TD
 | :--- | :--- | :--- | :--- |
 | **[01: Network Segmentation & Zero-Trust DNS](case-studies/01-network-segmentation-and-dns/)** | Network Security | GL.iNet Flint 2, TL-SG108E, Pi-hole v6, Unbound, Tailscale | Blast-radius containment, IoT isolation, recursive DNS privacy |
 | **[02: Business Continuity & Automated DR](case-studies/02-business-continuity-and-dr/)** | Availability / BC-DR | CyberPower UPS, NUT, Uptime Kuma, ntfy | Automated graceful shutdown, availability monitoring, incident alerting |
-| **[03: Atlas Infrastructure Migration](case-studies/03-atlas-infrastructure-migration/)** | Infrastructure Delivery | Ubuntu 26.04.1 LTS, ZFS, Docker Compose, rsync | Phased 1 TB data migration, checksum verification, capacity planning |
+| **[03: Atlas Infrastructure Migration](case-studies/03-atlas-infrastructure-migration/)** | Infrastructure Delivery | Debian, ZFS, Docker Compose, rsync | Phased 1 TB data migration, checksum verification, capacity planning |
 
 ---
 
 ## Architecture Decision Records (ADRs)
 
-* **[ADR 001: Bare-Metal Ubuntu + Docker vs. Proxmox](adrs/001-bare-metal-ubuntu-vs-proxmox.md)** *(In Progress)*
-* **[ADR 002: Tailscale Mesh VPN vs. Perimeter Port Forwarding](adrs/002-tailscale-zero-trust-vs-port-forwarding.md)** *(In Progress)*
+* **[ADR 001: Bare-Metal Debian + Docker vs. Proxmox](adrs/001-bare-metal-debian-vs-proxmox.md)**
+* **[ADR 002: Tailscale Mesh VPN vs. Perimeter Port Forwarding](adrs/002-tailscale-zero-trust-vs-port-forwarding.md)**
